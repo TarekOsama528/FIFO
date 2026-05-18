@@ -1,0 +1,384 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/osama/OneDrive/Desktop/DV_SV/FIFO
+T_opt
+!s110 1758506957
+VcgKT8bb`AC4YCUG?9[4`e0
+04 8 4 work FIFO_top fast 0
+=2-4c496cd0c0aa-68d0afcd-9-6314
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vFIFO
+Z3 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z4 !s110 1758506956
+!i10b 1
+!s100 dhW9OgJF72:oCCcZNOjie1
+Io>ohJi7nPJ47[2TOaSTGh2
+S1
+R1
+w1758506952
+8FIFO.sv
+FFIFO.sv
+!i122 57
+L0 8 131
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z7 !s108 1758506956.000000
+Z8 !s107 FIFO_top.sv|FIFO_mon.sv|FIFO_tb.sv|FIFO.sv|FIFO_scoreboard.sv|FIFO_coverage.sv|FIFO_if.sv|FIFO_transaction.sv|shared_pkg.sv|
+Z9 !s90 -reportprogress|300|-sv|shared_pkg.sv|FIFO_transaction.sv|FIFO_if.sv|FIFO_coverage.sv|FIFO_scoreboard.sv|FIFO.sv|FIFO_tb.sv|FIFO_mon.sv|FIFO_top.sv|+cover|
+!i113 0
+Z10 !s102 +cover
+Z11 o-sv +cover -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@f@i@f@o
+XFIFO_coverage_pkg
+R3
+Z12 DXx4 work 20 FIFO_transaction_pkg 0 22 RGDc4DTen@22S<EG3HY;j0
+R4
+!i10b 1
+!s100 9>]T:<R9knbmPM4KFjFeD0
+I`^gcEI=@>`TTd4j5d9j^92
+S1
+R1
+w1758486170
+8FIFO_coverage.sv
+FFIFO_coverage.sv
+!i122 57
+Z13 L0 1 0
+V`^gcEI=@>`TTd4j5d9j^92
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2
+n@f@i@f@o_coverage_pkg
+YFIFO_if
+R3
+R4
+!i10b 1
+!s100 Gg[5nlh^CC1M<zS;DUDH>0
+I:]ZTXQBLW4Nb9X65g;hTK1
+S1
+R1
+w1758483248
+8FIFO_if.sv
+FFIFO_if.sv
+!i122 57
+R13
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2
+n@f@i@f@o_if
+XFIFO_mon_sv_unit
+R3
+R3
+R12
+Z14 DXx4 work 17 FIFO_coverage_pkg 0 22 `^gcEI=@>`TTd4j5d9j^92
+Z15 DXx4 work 10 shared_pkg 0 22 j44Wd8nE[S_@oIc@CS8jg0
+Z16 DXx4 work 19 FIFO_scoreboard_pkg 0 22 ?2zY_fbK8VQi3g>o4?FQS0
+R4
+VO9h6ccMTPW3^ih8K0CJ=32
+r1
+!s85 0
+!i10b 1
+!s100 cKIZo0JVH0N8HXilnjn3e3
+IO9h6ccMTPW3^ih8K0CJ=32
+!i103 1
+S1
+R1
+Z17 w1758502803
+Z18 8FIFO_mon.sv
+Z19 FFIFO_mon.sv
+!i122 57
+R13
+R6
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2
+n@f@i@f@o_mon_sv_unit
+vFIFO_monitor
+R3
+R3
+R12
+R14
+R15
+R16
+DXx4 work 16 FIFO_mon_sv_unit 0 22 O9h6ccMTPW3^ih8K0CJ=32
+R4
+R5
+r1
+!s85 0
+!i10b 1
+!s100 OTaN9:S9mh=0=oj_0[`E;0
+IhUM_47eoAEb?@<cGVIimZ3
+!s105 FIFO_mon_sv_unit
+S1
+R1
+R17
+R18
+R19
+!i122 57
+L0 6 46
+R6
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2
+n@f@i@f@o_monitor
+XFIFO_scoreboard_pkg
+R3
+R12
+R15
+R4
+!i10b 1
+!s100 bjfNd2SAI4zP@iV1jaH441
+I?2zY_fbK8VQi3g>o4?FQS0
+S1
+R1
+w1758506867
+8FIFO_scoreboard.sv
+FFIFO_scoreboard.sv
+!i122 57
+R13
+V?2zY_fbK8VQi3g>o4?FQS0
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2
+n@f@i@f@o_scoreboard_pkg
+vFIFO_tb
+R3
+R3
+R12
+R15
+DXx4 work 15 FIFO_tb_sv_unit 0 22 c>Dfg[MJE3M7NVK8?dG]^0
+R4
+R5
+r1
+!s85 0
+!i10b 1
+!s100 d<QDE6RHLhJDe@L;C<L;e2
+IDe@UL3:KHjXLn6V9TaN2d1
+!s105 FIFO_tb_sv_unit
+S1
+R1
+Z20 w1758499029
+Z21 8FIFO_tb.sv
+Z22 FFIFO_tb.sv
+!i122 57
+L0 3 24
+R6
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2
+n@f@i@f@o_tb
+XFIFO_tb_sv_unit
+R3
+R3
+R12
+R15
+R4
+Vc>Dfg[MJE3M7NVK8?dG]^0
+r1
+!s85 0
+!i10b 1
+!s100 n<Q3HLPN0ZW@`l`2h=?n`0
+Ic>Dfg[MJE3M7NVK8?dG]^0
+!i103 1
+S1
+R1
+R20
+R21
+R22
+!i122 57
+R13
+R6
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2
+n@f@i@f@o_tb_sv_unit
+vFIFO_top
+R3
+R4
+!i10b 1
+!s100 _=zgRYA[XJ9]jjk_8=OkB3
+InH;XIjmhmh7ZY0X``QFe50
+S1
+R1
+w1758500535
+Z23 8FIFO_top.sv
+Z24 FFIFO_top.sv
+!i122 57
+Z25 L0 1 14
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2
+n@f@i@f@o_top
+XFIFO_transaction_pkg
+R3
+R4
+!i10b 1
+!s100 K@<B4HMN<_5ik0`X^XGKR3
+IRGDc4DTen@22S<EG3HY;j0
+S1
+R1
+w1758500863
+8FIFO_transaction.sv
+FFIFO_transaction.sv
+!i122 57
+R13
+VRGDc4DTen@22S<EG3HY;j0
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2
+n@f@i@f@o_transaction_pkg
+Xshared_pkg
+R3
+R4
+!i10b 1
+!s100 >R:VLY^WF1?RaAbkkijk80
+Ij44Wd8nE[S_@oIc@CS8jg0
+S1
+R1
+w1758495500
+8shared_pkg.sv
+Fshared_pkg.sv
+!i122 57
+R13
+Vj44Wd8nE[S_@oIc@CS8jg0
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2
+vvending_machine_top
+R3
+!s110 1758500523
+!i10b 1
+!s100 [95jfBoR;0lTzjfh4hPZT0
+IAB;Gz8h2;X9iOeo<JfXRQ2
+S1
+R1
+w1758480988
+R23
+R24
+!i122 14
+R25
+R5
+R6
+r1
+!s85 0
+31
+!s108 1758500523.000000
+!s107 shared_pkg.sv|FIFO_transaction.sv|FIFO_top.sv|FIFO_tb.sv|FIFO_scoreboard.sv|FIFO_mon.sv|FIFO_if.sv|FIFO_coverage.sv|FIFO.sv|
+!s90 FIFO.sv|FIFO_coverage.sv|FIFO_if.sv|FIFO_mon.sv|FIFO_scoreboard.sv|FIFO_tb.sv|FIFO_top.sv|FIFO_transaction.sv|shared_pkg.sv|
+!i113 0
+o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
